@@ -1,6 +1,6 @@
 # [Marine Weather API](https://apiverve.com/marketplace/marineweather?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Marine Weather fetches offshore weather conditions for any marine coordinates by latitude and longitude. Each response details high and low temperatures, maximum wind speeds, precipitation totals, humidity, UV index, and sunrise and sunset times.
+Marine Weather fetches offshore weather conditions for any marine coordinates by latitude and longitude. Each response details significant wave height, swell, water temperature and gusts alongside high and low temperatures, maximum wind speeds, precipitation totals, humidity, UV index, and sunrise and sunset times.
 
 The Marine Weather API provides a simple, reliable way to integrate marine weather functionality into your applications. Built for developers who need production-ready marine weather capabilities without the complexity of building from scratch.
 
