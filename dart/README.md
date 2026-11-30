@@ -1,6 +1,6 @@
 # Marine Weather API - Dart/Flutter Client
 
-Marine Weather fetches offshore weather conditions for any marine coordinates by latitude and longitude. Each response details high and low temperatures, maximum wind speeds, precipitation totals, humidity, UV index, and sunrise and sunset times.
+Marine Weather fetches offshore weather conditions for any marine coordinates by latitude and longitude. Each response details significant wave height, swell, water temperature and gusts alongside high and low temperatures, maximum wind speeds, precipitation totals, humidity, UV index, and sunrise and sunset times.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_marineweather.svg)](https://pub.dev/packages/apiverve_marineweather)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_marineweather: ^1.2.6
+  apiverve_marineweather: ^1.2.7
 ```
 
 Then run:
