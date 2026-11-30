@@ -1,10 +1,10 @@
 [project]
 name = "apiverve-marineweather"
-version = "1.2.6"
+version = "1.2.7"
 authors = [
   { name="APIVerve", email="hello@apiverve.com" },
 ]
-description = "Marine Weather fetches offshore weather conditions for any marine coordinates by latitude and longitude. Each response details high and low temperatures, maximum wind speeds, precipitation totals, humidity, UV index, and sunrise and sunset times."
+description = "Marine Weather fetches offshore weather conditions for any marine coordinates by latitude and longitude. Each response details significant wave height, swell, water temperature and gusts alongside high and low temperatures, maximum wind speeds, precipitation totals, humidity, UV index, and sunrise and sunset times."
 keywords = ["marine weather api", "ocean forecast api", "marine weather data api", "ocean weather api", "ocean weather"]
 readme = "README.md"
 requires-python = ">=3.9"
