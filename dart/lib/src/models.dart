@@ -58,30 +58,39 @@ class PremiumInfo {
 class MarineweatherData {
   MarineweatherDataLocation? location;
   MarineweatherDataWeather? weather;
+  List<dynamic>? hourly;
+  List<MarineweatherDataDaysItem>? days;
 
   MarineweatherData({
     this.location,
     this.weather,
+    this.hourly,
+    this.days,
   });
 
   factory MarineweatherData.fromJson(Map<String, dynamic> json) => MarineweatherData(
       location: json['location'] != null ? MarineweatherDataLocation.fromJson(json['location']) : null,
       weather: json['weather'] != null ? MarineweatherDataWeather.fromJson(json['weather']) : null,
+      hourly: (json['hourly'] as List?)?.cast<dynamic>(),
+      days: (json['days'] as List?)?.map((e) => MarineweatherDataDaysItem.fromJson(e)).toList(),
     );
 }
 
 class MarineweatherDataLocation {
   num? lat;
   num? lon;
+  String? timezone;
 
   MarineweatherDataLocation({
     this.lat,
     this.lon,
+    this.timezone,
   });
 
   factory MarineweatherDataLocation.fromJson(Map<String, dynamic> json) => MarineweatherDataLocation(
       lat: json['lat'],
       lon: json['lon'],
+      timezone: json['timezone'],
     );
 }
 
@@ -109,6 +118,8 @@ class MarineweatherDataWeather {
   num? avgvismiles;
   String? moonphase;
   num? moonillumination;
+  dynamic marine;
+  dynamic tides;
 
   MarineweatherDataWeather({
     this.date,
@@ -134,6 +145,8 @@ class MarineweatherDataWeather {
     this.avgvismiles,
     this.moonphase,
     this.moonillumination,
+    this.marine,
+    this.tides,
   });
 
   factory MarineweatherDataWeather.fromJson(Map<String, dynamic> json) => MarineweatherDataWeather(
@@ -160,6 +173,53 @@ class MarineweatherDataWeather {
       avgvismiles: json['avgvismiles'],
       moonphase: json['moonphase'],
       moonillumination: json['moonillumination'],
+      marine: json['marine'],
+      tides: json['tides'],
+    );
+}
+
+class MarineweatherDataDaysItem {
+  String? date;
+  num? maxtempc;
+  num? mintempc;
+  num? maxtempf;
+  num? mintempf;
+  num? maxwindkph;
+  num? maxwindmph;
+  num? totalprecipmm;
+  num? totalprecipin;
+  String? condition;
+  dynamic marine;
+  dynamic tides;
+
+  MarineweatherDataDaysItem({
+    this.date,
+    this.maxtempc,
+    this.mintempc,
+    this.maxtempf,
+    this.mintempf,
+    this.maxwindkph,
+    this.maxwindmph,
+    this.totalprecipmm,
+    this.totalprecipin,
+    this.condition,
+    this.marine,
+    this.tides,
+  });
+
+  factory MarineweatherDataDaysItem.fromJson(Map<String, dynamic> json) => MarineweatherDataDaysItem(
+      date: json['date'],
+      maxtempc: json['maxtempc'],
+      mintempc: json['mintempc'],
+      maxtempf: json['maxtempf'],
+      mintempf: json['mintempf'],
+      maxwindkph: json['maxwindkph'],
+      maxwindmph: json['maxwindmph'],
+      totalprecipmm: json['totalprecipmm'],
+      totalprecipin: json['totalprecipin'],
+      condition: json['condition'],
+      marine: json['marine'],
+      tides: json['tides'],
     );
 }
 
