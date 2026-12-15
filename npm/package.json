@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/marineweather",
-  "version": "1.2.7",
+  "version": "1.2.8",
   "description": "Marine Weather fetches offshore weather conditions for any marine coordinates by latitude and longitude. Each response details significant wave height, swell, water temperature and gusts alongside high and low temperatures, maximum wind speeds, precipitation totals, humidity, UV index, and sunrise and sunset times.",
   "main": "index.js",
   "types": "index.d.ts",

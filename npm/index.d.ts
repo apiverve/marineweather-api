@@ -27,11 +27,29 @@ declare module '@apiverve/marineweather' {
   interface MarineWeatherData {
       location: Location;
       weather:  Weather;
+      hourly:   any[];
+      days:     Day[];
+  }
+  
+  interface Day {
+      date:          Date | null;
+      maxtempc:      number | null;
+      mintempc:      number | null;
+      maxtempf:      number | null;
+      mintempf:      number | null;
+      maxwindkph:    number | null;
+      maxwindmph:    number | null;
+      totalprecipmm: number | null;
+      totalprecipin: number | null;
+      condition:     null | string;
+      marine:        null;
+      tides:         null;
   }
   
   interface Location {
-      lat: number | null;
-      lon: number | null;
+      lat:      number | null;
+      lon:      number | null;
+      timezone: null | string;
   }
   
   interface Weather {
@@ -58,6 +76,8 @@ declare module '@apiverve/marineweather' {
       avgvismiles:      number | null;
       moonphase:        null | string;
       moonillumination: number | null;
+      marine:           null;
+      tides:            null;
   }
 
   export default class marineweatherWrapper {
