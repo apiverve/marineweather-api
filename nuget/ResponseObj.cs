@@ -37,6 +37,51 @@ namespace APIVerve.API.MarineWeather
 
         [JsonProperty("weather")]
         public Weather Weather { get; set; }
+
+        [JsonProperty("hourly")]
+        public object[] Hourly { get; set; }
+
+        [JsonProperty("days")]
+        public Day[] Days { get; set; }
+    }
+
+    public partial class Day
+    {
+        [JsonProperty("date")]
+        public DateTimeOffset? Date { get; set; }
+
+        [JsonProperty("maxtempc")]
+        public double? Maxtempc { get; set; }
+
+        [JsonProperty("mintempc")]
+        public double? Mintempc { get; set; }
+
+        [JsonProperty("maxtempf")]
+        public double? Maxtempf { get; set; }
+
+        [JsonProperty("mintempf")]
+        public double? Mintempf { get; set; }
+
+        [JsonProperty("maxwindkph")]
+        public double? Maxwindkph { get; set; }
+
+        [JsonProperty("maxwindmph")]
+        public double? Maxwindmph { get; set; }
+
+        [JsonProperty("totalprecipmm")]
+        public double? Totalprecipmm { get; set; }
+
+        [JsonProperty("totalprecipin")]
+        public double? Totalprecipin { get; set; }
+
+        [JsonProperty("condition")]
+        public string Condition { get; set; }
+
+        [JsonProperty("marine")]
+        public object Marine { get; set; }
+
+        [JsonProperty("tides")]
+        public object Tides { get; set; }
     }
 
     public partial class Location
@@ -46,6 +91,9 @@ namespace APIVerve.API.MarineWeather
 
         [JsonProperty("lon")]
         public double? Lon { get; set; }
+
+        [JsonProperty("timezone")]
+        public string Timezone { get; set; }
     }
 
     public partial class Weather
@@ -118,6 +166,12 @@ namespace APIVerve.API.MarineWeather
 
         [JsonProperty("moonillumination")]
         public long? Moonillumination { get; set; }
+
+        [JsonProperty("marine")]
+        public object Marine { get; set; }
+
+        [JsonProperty("tides")]
+        public object Tides { get; set; }
     }
 
     public partial class Premium
