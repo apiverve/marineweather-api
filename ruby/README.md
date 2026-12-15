@@ -78,33 +78,53 @@ client = APIVerve::Marineweather::Client.new(
   "data": {
     "location": {
       "lat": 29.48003,
-      "lon": -37.62424
+      "lon": -37.62424,
+      "timezone": "Etc/GMT+2"
     },
     "weather": {
-      "date": "2026-09-17",
-      "avghumidity": 86,
-      "condition": "Moderate or heavy rain shower",
+      "date": "2026-12-09",
+      "avghumidity": 77,
+      "condition": "Light drizzle",
       "uv": 5,
-      "sunrise": "05:53 AM",
-      "sunset": "06:08 PM",
-      "moonrise": "12:04 PM",
-      "moonset": "10:42 PM",
-      "maxtempc": 25.9,
-      "maxtempf": 78.6,
-      "mintempc": 21.3,
-      "mintempf": 70.3,
-      "avgtempc": 24.9,
-      "avgtempf": 76.8,
-      "maxwindmph": 15.4,
-      "maxwindkph": 24.7,
-      "totalprecipmm": 14.89,
-      "totalprecipin": 0.59,
+      "sunrise": "07:13 AM",
+      "sunset": "05:31 PM",
+      "moonrise": "08:00 AM",
+      "moonset": "06:04 PM",
+      "maxtempc": 21.8,
+      "maxtempf": 71.2,
+      "mintempc": 20.4,
+      "mintempf": 68.7,
+      "avgtempc": 21.2,
+      "avgtempf": 70.2,
+      "maxwindmph": 9.8,
+      "maxwindkph": 15.8,
+      "totalprecipmm": 1.16,
+      "totalprecipin": 0.05,
       "totalsnowcm": 0,
-      "avgviskm": 7.4,
-      "avgvismiles": 4,
-      "moonphase": "First Quarter",
-      "moonillumination": 42
-    }
+      "avgviskm": 9.7,
+      "avgvismiles": 6,
+      "moonphase": "New Moon",
+      "moonillumination": 1,
+      "marine": null,
+      "tides": null
+    },
+    "hourly": [],
+    "days": [
+      {
+        "date": "2026-12-09",
+        "maxtempc": 21.8,
+        "mintempc": 20.4,
+        "maxtempf": 71.2,
+        "mintempf": 68.7,
+        "maxwindkph": 15.8,
+        "maxwindmph": 9.8,
+        "totalprecipmm": 1.16,
+        "totalprecipin": 0.05,
+        "condition": "Light drizzle",
+        "marine": null,
+        "tides": null
+      }
+    ]
   }
 }
 ```
